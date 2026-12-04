@@ -1,4 +1,4 @@
-const cl = console.log;
+ const cl = console.log;
 
 const stdForm = document.getElementById('stdForm');
 const fnameControl = document.getElementById('fname');
@@ -53,7 +53,7 @@ function createTable (arr){
     <td>${std.batch}</td>
     <td>
         <i class="fa-solid fa-pen-to-square text-primary fa-2x" role="button"></i>
-    </button>
+   
     </td>
 
     <td>
